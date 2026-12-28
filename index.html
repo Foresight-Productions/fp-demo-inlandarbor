@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<!--
+Idea: a tree made of nothing but what they say about trees.
+Motion verb: grow.
+Signature moment: We love trees! sits on the ground, then the word trees stands up letter by letter, becomes a trunk, forks into limbs made of their own phrases and blooms redbud pink as the view pulls back.
+Material: ink, paper and room.
+Fonts: Literata for everything.
+Color strategy: committed. Paper and bark ink, with redbud pink saved for the bloom and the last screen.
+Palette (OKLCH): paper .957 .013 350 / bark .24 .03 38 / redbud .6 .2 352 / bloom .78 .13 352 / soil .24 .03 38
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inland Arbor | Certified arborist in Yakima and Ellensburg</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Pruning, crown restoration, cabling, planting, roots and soil, and TRAQ tree risk reports in Yakima, Ellensburg and Central Washington. (509) 654-5404.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#f6eef1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inland Arbor">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-inlandarbor/">
+<meta property="og:title" content="Inland Arbor | Certified arborist in Yakima and Ellensburg">
+<meta property="og:description" content="Pruning, crown restoration, cabling, planting, roots and soil, and TRAQ tree risk reports in Yakima, Ellensburg and Central Washington. (509) 654-5404.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-inlandarbor/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A tree made of sentences, blooming redbud pink, with the words We love trees at its foot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inland Arbor | Certified arborist in Yakima and Ellensburg">
+<meta name="twitter:description" content="Pruning, crown restoration, cabling, planting, roots and soil, and TRAQ tree risk reports in Yakima, Ellensburg and Central Washington. (509) 654-5404.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-inlandarbor/assets/og.jpg">
+<link rel="preload" href="assets/literata.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Inland Arbor", "telephone": "+15096545404", "areaServed": ["Yakima, Washington", "Ellensburg, Washington", "Central Washington"], "sameAs": ["https://www.facebook.com/InlandArbor"]}
+</script>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='cine'</script>
+<style>
+@font-face{font-family:Literata;src:url(assets/literata.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Literata fb";src:local("Georgia");size-adjust:104.1%;ascent-override:112.1%;descent-override:30.0%;line-gap-override:0%}
+
+:root{--paper:oklch(.957 .013 350);--bark:oklch(.24 .03 38);--pink:oklch(.6 .2 352);--bloom:oklch(.78 .13 352);--nav:68px;--soil:176px;--pad:clamp(16px,4.4vw,64px);--out:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:var(--nav);-webkit-text-size-adjust:100%}
+body{font:400 19px/1.55 Literata,"Literata fb",Georgia,serif;color:var(--bark);background:var(--paper)}a{color:inherit;text-underline-offset:.2em}h1,h2,h3{font-weight:700;line-height:1;letter-spacing:-.022em;text-wrap:balance}p{text-wrap:pretty}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#nav{background:var(--paper)}.brand{font-weight:700;font-size:24px;letter-spacing:-.015em}.nav-links a{font-weight:500;font-size:18px}.num{font-weight:700!important;background:var(--bark);color:var(--paper);padding:0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;font:700 18px/1.1 Literata,"Literata fb",serif;text-decoration:none;border:0;cursor:pointer;background:var(--bark);color:var(--paper);white-space:nowrap;transition:transform .15s var(--out),background-color .2s,color .2s}.btn:active{transform:translateY(2px)}
+@media(hover:hover){.btn:hover{background:oklch(.45 .17 352);color:var(--paper)}}
+/* the tree */
+.stage{position:relative;height:100svh;min-height:560px;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.soil{position:absolute;inset:auto 0 0;height:var(--soil);background:var(--bark);color:var(--paper)}
+.words{position:absolute;inset:auto 0 0;height:var(--soil);padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:32px;color:var(--paper)}.words p{max-width:40ch;font-size:20px;line-height:1.45}.words div{display:flex;gap:10px;flex:none}.words .btn{background:var(--paper);color:var(--bark)}.words .btn+.btn{background:none;color:var(--paper);box-shadow:inset 0 0 0 2px currentColor}
+h1{position:absolute;left:calc(var(--pad) - .04em);bottom:calc(var(--soil) - .03em);font-size:min(9.3vw,20svh);line-height:.9;white-space:nowrap;letter-spacing:-.035em;transform-origin:0 calc(100% - .03em)}h1 b{font-weight:inherit}
+.cine #top{height:330svh}.cine .stage{position:sticky;top:0}h1 span{display:inline-block;white-space:pre}.cine h1 span{will-change:transform}
+/* what is your tree */
+.which{background:var(--bark);color:var(--paper);padding:clamp(24px,4vw,56px) var(--pad) clamp(56px,8vw,112px)}
+.pick{font-size:clamp(33px,4.75vw,72px);line-height:1.16;letter-spacing:-.022em;font-weight:500;max-width:21em}.pick h2{display:inline;font:inherit;letter-spacing:inherit;color:oklch(.78 .02 350)}
+.pick button{display:inline;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;padding:.03em .1em .06em;margin:0 .12em 0 -.02em;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em;text-decoration-color:oklch(.6 .05 350);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.pick button[aria-pressed=true]{background:var(--bloom);color:var(--bark);text-decoration:none}@media(hover:hover){.pick button:hover{text-decoration-color:var(--bloom)}}
+.ans{margin-top:clamp(28px,4.5vw,64px);border-top:3px solid var(--bloom);padding-top:clamp(20px,2.4vw,34px)}.ans article{display:grid;grid-template-columns:1.15fr 1fr;gap:18px clamp(28px,5vw,80px);align-items:start;min-height:210px}.ans article[hidden]{display:none}.ans h3{font-size:clamp(46px,6.6vw,104px);color:var(--bloom);line-height:.95}.ans p{font-size:clamp(19px,1.6vw,23px);max-width:44ch}.ans .btn{background:var(--paper);color:var(--bark);margin-top:20px}
+/* what we will not do */
+.never{padding:clamp(64px,10vw,150px) var(--pad)}.never h2{font-size:clamp(60px,12.4vw,206px);letter-spacing:-.045em;line-height:.86}.never ul{list-style:none;padding:0;margin-top:clamp(30px,5vw,76px);display:grid;grid-template-columns:repeat(3,1fr);gap:26px clamp(24px,4vw,64px)}.never h3{font-size:clamp(27px,2.4vw,36px);margin-bottom:10px;line-height:1.08}.never p{max-width:36ch}
+/* cost */
+.cost{padding:0 var(--pad) clamp(64px,9vw,130px);display:grid;grid-template-columns:auto auto 1.1fr;gap:34px clamp(32px,6vw,100px);align-items:end}.cost{scroll-margin-top:36px}.cost strong{display:block;font-size:clamp(92px,13vw,210px);line-height:.82;letter-spacing:-.055em;font-weight:700}.cost p{margin-top:16px;max-width:24ch}.cost .also{align-self:end}.cost h2{font-size:clamp(33px,3.3vw,50px)}.cost .also p{max-width:42ch;margin-top:12px}
+/* contact */
+#contact{background:var(--bloom);padding:clamp(56px,8vw,112px) var(--pad);display:grid;grid-template-columns:1.15fr 1fr;gap:30px clamp(32px,5vw,88px);align-items:end}#contact h2{font-size:clamp(56px,8.6vw,142px);line-height:1.08;letter-spacing:-.04em}
+.phone{display:inline-flex;align-items:center;min-height:52px;font-weight:700;font-size:clamp(34px,4vw,58px);line-height:1.1;letter-spacing:-.025em;margin:20px 0 10px;text-decoration-thickness:3px}.at{max-width:40ch}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}form label{display:block;font-weight:600;font-size:17px}label.all,form .btn,#said{grid-column:1/-1}form input,textarea{display:block;width:100%;margin-top:6px;border:0;border-radius:0;background:var(--paper);color:var(--bark);font:inherit;font-weight:400;padding:12px 14px;min-height:52px}textarea{min-height:110px;resize:vertical}#said{font-weight:700;min-height:1.5em}
+footer{background:var(--bark);color:var(--paper);padding:24px var(--pad);font-size:17px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;align-items:center}footer a{display:inline-flex;min-height:44px;align-items:center}
+.bar a{background:var(--bark);color:var(--paper);box-shadow:inset 0 2px oklch(.45 .03 38)}.bar a+a{background:var(--bloom);color:var(--bark);box-shadow:none}
+
+#nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad)}
+.brand,.nav-links a{text-decoration:none;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:clamp(16px,2.2vw,34px)}.nav-links a:not(.num):hover{text-decoration:underline}
+.nav-toggle{display:none}.bar{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:820px){
+ .bar{position:fixed;inset:auto 0 0;z-index:40;display:grid;grid-template-columns:1fr 1fr;height:calc(60px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);transform:translateY(102%);visibility:hidden;transition:transform .35s var(--out),visibility 0s .35s}
+ .bar.on{transform:none;visibility:visible;transition:transform .35s var(--out)}
+ .bar a{display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;white-space:nowrap}
+ .bar a:focus-visible{outline-offset:-6px}
+}
+@media(max-width:768px){
+ .nav-toggle{display:grid;place-items:center;width:48px;height:48px;margin-right:-11px;background:none;border:0;color:inherit;cursor:pointer;position:relative;z-index:2}
+ .nav-toggle span,.nav-toggle span::before{content:"";display:block;width:26px;height:2.5px;background:currentColor;transition:transform .3s var(--out)}
+ .nav-toggle span{transform:translateY(-4px)}.nav-toggle span::before{transform:translateY(8px)}
+ .nav-toggle[aria-expanded=true] span{transform:rotate(45deg)}.nav-toggle[aria-expanded=true] span::before{transform:rotate(-90deg)}
+ .brand{position:relative;z-index:2}
+ .nav-links{position:fixed;inset:0;z-index:1;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:80px var(--pad) 40px;visibility:hidden;transition:transform .45s var(--out),visibility 0s .45s}
+ .nav-links.open{transform:none;visibility:visible;transition:transform .45s var(--out)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media(max-width:768px){.nav-links{background:var(--paper);transform:translateY(-102%)}.nav-links a{font-weight:700;font-size:40px;letter-spacing:-.02em}.nav-links .num{font-size:27px;margin-top:18px;min-height:56px}}
+@media(max-width:820px){
+ :root{--nav:60px;--soil:206px}body{font-size:18px}
+ .words{flex-direction:column;align-items:flex-start;justify-content:center;gap:14px}.words p{font-size:18px;line-height:1.4}.words .btn{min-height:50px;padding:0 20px;font-size:17px}.moved .words div{visibility:hidden}
+ h1{font-size:min(23.5vw,16svh)}h1 span{display:block;width:max-content}
+ .which{padding-top:20px}.pick{font-size:32px;line-height:1.25}.pick button{min-height:46px}
+ .ans article,.never ul,#contact{grid-template-columns:1fr}.ans article{min-height:370px;align-content:start}.never h2{font-size:18vw}
+ .cost{grid-template-columns:1fr 1.15fr;gap:38px 20px;align-items:start}.cost strong{font-size:min(27vw,170px)}.cost .also{grid-column:1/-1}.cost p{font-size:17px}
+ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+</style><noscript><style>.stage{height:78svh}</style></noscript>
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+ <a class="brand" href="#top">Inland Arbor</a>
+ <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span></button>
+ <div class="nav-links" id="links"><a href="#which">Your tree</a><a href="#never">What we won’t do</a><a href="#cost">Cost</a><a href="#contact">Contact</a><a class="num" href="tel:+15096545404">(509) 654-5404</a></div>
+</nav>
+<main>
+<section id="top" aria-label="Inland Arbor, tree care in Yakima"><div class="stage">
+<div class="soil"></div><canvas aria-hidden="true"></canvas>
+<h1><span>We love </span><span>trees!</span></h1>
+<div class="words"><p>A certified arborist and a climbing crew for the trees of Yakima, Ellensburg and Central Washington.</p><div><a class="btn" href="#which">About your tree</a><a class="btn" href="tel:+15096545404">Call us</a></div></div>
+</div></section>
+<section class="which" id="which"><div class="pick" role="group" aria-labelledby="mt"><h2 id="mt">My tree is</h2> <button type="button" aria-pressed="true" data-i="0">way too big</button> <button type="button" aria-pressed="false" data-i="1">topped years ago</button> <button type="button" aria-pressed="false" data-i="2">dying, and I keep watering it</button> <button type="button" aria-pressed="false" data-i="3">splitting in two</button> <button type="button" aria-pressed="false" data-i="4">scaring me</button> <button type="button" aria-pressed="false" data-i="5">two years old</button> <button type="button" aria-pressed="false" data-i="6">my neighbor’s</button></div><div class="ans" aria-live="polite"><article><h3>Then it is the wrong tree.</h3><div><p>A big tree cannot be made much smaller without making it more dangerous and more expensive to keep. If the height is the problem, think about replacing it with a shorter species.</p><a class="btn" href="#contact" data-say="My tree is way too big.">Ask about my tree</a></div></article><article hidden><h3>It may still come back.</h3><div><p>In many cases we can train the sprouts that grew after topping into a strong, beautiful crown. We always look for an alternative to removal, since mature trees take a lifetime to replace.</p><a class="btn" href="#contact" data-say="My tree was topped years ago.">Ask about my tree</a></div></article><article hidden><h3>Put the hose down.</h3><div><p>Too much water has about the same impact on a tree as not enough. Let us come and look at the roots and the soil before anybody cuts anything.</p><a class="btn" href="#contact" data-say="My tree is dying and I have been watering it.">Ask about my tree</a></div></article><article hidden><h3>Keep both halves.</h3><div><p>Taking one side off leaves a wound that can never heal. We brace the weak joint and run a stretchy cable up top, so the whole canopy stays.</p><a class="btn" href="#contact" data-say="My tree is splitting where two trunks meet.">Ask about my tree</a></div></article><article hidden><h3>Let us measure that.</h3><div><p>A TRAQ report is a formal, standard way to work out how likely a tree is to fail. It is what we use when a sale, a big decision or a lawyer is waiting on the answer.</p><a class="btn" href="#contact" data-say="I am worried my tree could fall and may need a TRAQ report.">Ask about my tree</a></div></article><article hidden><h3>Perfect timing.</h3><div><p>Structural pruning at two to three years sets up the whole canopy. Most of the dangerous, expensive problems in big trees could have been prevented about now.</p><a class="btn" href="#contact" data-say="I have a young tree that needs structural pruning.">Ask about my tree</a></div></article><article hidden><h3>No.</h3><div><p>“Go talk to your neighbor about it and call back when you have an agreement.”</p><a class="btn" href="#contact" data-say="It is my neighbor’s tree, and we have an agreement.">Call back about it</a></div></article></div></section>
+<section class="never" id="never"><h2>We don’t top trees.</h2><ul>
+ <li><h3>Not even if you ask nicely.</h3><p>It introduces decay and brings on a crowd of weakly attached new tops. The tree ends up less healthy and more dangerous.</p></li>
+ <li><h3>No spikes in a living tree.</h3><p>Climbing spurs gouge the living layer under the bark. We save them for a tree that is coming down anyway.</p></li>
+ <li><h3>No quick green fix.</h3><p>We generally discourage chemical fertilizers. Ours are fully organic and slow, so the tree is not forced into growth it cannot hold up.</p></li></ul></section>
+<section class="cost" id="cost"><div><strong>$0</strong><p>for a written estimate on the work.</p></div><div><strong>$75</strong><p>an hour for a consultation about your trees.</p></div>
+ <div class="also"><h2>Yes, we hang swings.</h2><p>Also arborvitae, roses in season, fruit trees, a cleared view, a satellite dish that needs one, yard cleanup, gutters and bobcat work.</p></div></section>
+<section id="contact"><div><h2>Help it outlive us all.</h2><a class="phone" href="tel:+15096545404">(509) 654-5404</a><p class="at">Working in the Northwest since 1999, and in Yakima’s desert climate since 2003.</p></div>
+ <form><label>Name<input name="name" autocomplete="name" required></label><label>Phone<input name="phone" type="tel" autocomplete="tel" required></label><label class="all">Tell us about the tree<textarea name="need" required></textarea></label><button class="btn">Ask us to take a look</button><p id="said" role="status"></p></form></section>
+</main>
+<footer><span>Inland Arbor. Yakima, Ellensburg and Central Washington.</span><a href="https://www.facebook.com/InlandArbor">Facebook</a></footer>
+<div class="bar"><a href="tel:+15096545404">Call us</a><a href="#contact">Ask about a tree</a></div>
+<script>
+
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* menu */
+{const t=$('.nav-toggle'),l=$('#links'),set=o=>{l.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu')};
+t.onclick=()=>set(!l.classList.contains('open'));l.onclick=e=>{if(e.target.closest('a'))set(false)};addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);t.focus()}})}
+/* the form: links can start the message, never overwrite one */
+const box=$('[name=need]');let typed=false,filled='';box.addEventListener('input',()=>typed=box.value.trim()!==''&&box.value!==filled);
+const fill=s=>{if(!typed&&s){box.value=filled=s}};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-say]');if(a)fill(a.dataset.say)});
+$('form').addEventListener('submit',e=>{e.preventDefault();$('#said').textContent='This is a preview, so the form is not connected yet. Call (509) 654-5404.'});
+/* phone bar: in after the opening starts, out for the form */
+{const bar=$('.bar'),c=$('#contact');let w=false;const f=()=>{w=false;const on=scrollY>innerHeight*0.3&&c.getBoundingClientRect().top>innerHeight*.72;bar.classList.toggle('on',on);document.documentElement.classList.toggle('moved',on)};addEventListener('scroll',()=>{if(!w){w=true;requestAnimationFrame(f)}},{passive:true});f()}
+
+/* my tree is */
+{const b=$$('.pick button'),a=$$('.ans article');$('.pick').onclick=e=>{const t=e.target.closest('button');if(!t)return;b.forEach(x=>x.setAttribute('aria-pressed',x===t));a.forEach((x,i)=>x.hidden=i!=t.dataset.i)}}
+/* a tree set in type */
+{const cv=$('.stage canvas'),g=cv.getContext('2d'),st=$('.stage'),top=$('#top'),h1=$('h1'),love=$('h1 span'),word=$$('h1 span')[1],cl=v=>v<0?0:v>1?1:v,ez=t=>t*t*(3-2*t);
+const LIMB=['no topping','since 1999','outlive us'],LONG=['a lifetime','to replace','mature trees','by hand','climb and rig','shade beauty'],KIND=['redbud','lilac','katsura','maple','oak birch','pear plum','cedar'];
+let W,H,D,ground,bx,G=[],Dm=1,scale=1,atlas,AW={},cur=0,q=-1,run=false,sd,near=1,end=0,trunk=1,x0=0,hx=[],hf=100,tw=119,ready=false;const SEEDS=[105,70],R=()=>(sd=sd*16807%2147483647)/2147483647;
+const CELL=112,EM=72,chars=[...new Set(('trees'+LIMB.concat(LONG,KIND).join('')).split(''))].filter(c=>c!=' '),INK=['oklch(.24 .03 38)','oklch(.6 .2 352)','oklch(.7 .18 352)','oklch(.8 .12 352)','oklch(.42 .035 38)'];
+const cut=()=>{atlas=document.createElement('canvas');atlas.width=CELL*chars.length;atlas.height=CELL*INK.length;const a=atlas.getContext('2d');a.font=`700 ${EM}px Literata, Georgia, serif`;a.textAlign='center';a.textBaseline='alphabetic';INK.forEach((c,r)=>{a.fillStyle=c;chars.forEach((k,i)=>{a.fillText(k,(i+.5)*CELL,r*CELL+CELL*.5+EM*.25);AW[k]=a.measureText(k).width/EM})});AW[' ']=.24};
+const plant=()=>{sd=W<=820?SEEDS[1]:SEEDS[0];G=[];const slim=W<=820,TL=slim?270:225,fork=slim?1.02:1.16,B=[],deep=4;let n1=0,n2=0;
+const grow=(x,y,a,len,w0,w1,d,dep,side)=>{const P=[[x,y,a]],N=12;let c=(R()-.5)*(dep?.5:.24);for(let i=0;i<N;i++){a+=c/N+(Math.PI/2-a)*(dep?(slim?.03:.016):.03);if(dep>2)a+=(R()-.5)*.1;x+=Math.cos(a)*len/N;y+=Math.sin(a)*len/N;P.push([x,y,a])}
+/* every limb carries one whole phrase, sized to fill it */
+let t=dep==0?'trees':dep==1?LIMB[n1++%3]:dep==2?LONG[n2++%6]:KIND[Math.floor(R()*7)];const flip=dep&&Math.cos((P[0][2]+P[N][2])/2)<-.02;if(flip)t=[...t].reverse().join('');const st0=dep?w0*(dep==1?1:.7):8,run=len-st0;let nat=0;for(let i=0;i<t.length;i++)nat+=AW[t[i]]*(w0+(w1-w0)*i/t.length)*1.36;const f=Math.min(1.3,run/nat),gap=(run-nat*f)/t.length,C=[];let s=st0;
+for(let i=0;i<t.length;i++){const z=(w0+(w1-w0)*i/t.length)*1.36*f,k=t[i],ad=AW[k]*z+gap,u=Math.min(.999,(s+ad/2)/len)*N,j=Math.floor(u),h=u-j,p=P[j],r=P[j+1];C.push({x:p[0]+(r[0]-p[0])*h,y:p[1]+(r[1]-p[1])*h,a:p[2]+(r[2]-p[2])*h+(flip?Math.PI:0),z,k,d:d+s,c:0,dep,i});s+=ad}
+/* limbs that lean left read from the tip down, so no line stands on its head */
+for(const o of C)if(o.k!=' ')G.push(o);
+if(dep>=2){const m=Math.round(len/(dep==2?14:slim?5.5:3.6));for(let i=0;i<m;i++){const u=(dep==2?.45+.55*R():R()**.7)*N,j=Math.min(N-1,Math.floor(u)),p=P[j],q=R()*6.28,l=Math.sqrt(R())*36;B.push({x:p[0]+Math.cos(q)*l,y:p[1]+Math.sin(q)*l,a:R()*6.28,z:16+R()*R()*40,k:'redbud'[Math.floor(R()*6)],d:760+R()*620,c:1+Math.floor(R()*3),b:1})}}
+if(dep<deep){const k=dep==0?3:R()<.35?3:2,sp=(dep==0?.72:.56)*fork;for(let i=0;i<k;i++){const o=(i-(k-1)/2)*(k==3?1:1.5)*sp+(R()-.5)*.16;grow(x,y,a+o,len*(dep==0?(slim?.95:1.12):.62+.16*R()),w1*(dep==0?.78:.74),w1*.5+1,d+len,dep+1)}
+if(dep==1||dep==2){const j=Math.round(.55*N),p=P[j],o=(R()<.5?-1:1)*(.75+R()*.3)*fork;grow(p[0],p[1],p[2]+o,len*.55,(w0+w1)*.27,w1*.4+1,d+len*.55,dep+2)}}};
+grow(0,0,Math.PI/2+.04,TL,slim?76:88,slim?60:68,0,0);
+let ax=0,bw=0,ay=0;for(const o of G.concat(B)){ax=Math.min(ax,o.x);bw=Math.max(bw,o.x);ay=Math.max(ay,o.y)}
+const sky=ground-(slim?60:68);scale=slim?Math.min(sky/(ay+26),W*1.16/(bw-ax)):Math.min(sky/(ay+20),W*.97/(bw-ax));near=Math.max(scale*1.25,sky*(slim?.6:.8)/TL);trunk=TL;
+end=W/2-(ax+bw)/2*scale;end=slim?Math.max(W*.5,Math.min(W*.62,end)):Math.max(W*.4,Math.min(W*.6,end));tw=slim?104:120;bx=slim?W*.6:x0+.4*tw*near;G=G.concat(B);Dm=1380};
+const size=()=>{W=st.clientWidth;H=st.clientHeight;D=Math.min(2,devicePixelRatio||1);cv.width=W*D;cv.height=H*D;ground=H-$('.soil').offsetHeight;love.style.transform='none';const s=st.getBoundingClientRect(),n=word.firstChild,rg=document.createRange();hf=parseFloat(getComputedStyle(h1).fontSize);hx=[0,1,2,3,4].map(i=>{rg.setStart(n,i);rg.setEnd(n,i+1);const b=rg.getBoundingClientRect();return b.left-s.left+b.width/2+hf*.0175});rg.setStart(n,0);rg.setEnd(n,1);x0=rg.getBoundingClientRect().left-s.left;love.style.transformOrigin=(W<=820?'0':'100%')+' calc(100% - .03em)';plant();q=-1;kick()};
+const draw=()=>{const max=top.offsetHeight-H,p=max>40?cl(scrollY/max):1;cur=calm?p:cur+(p-cur)*.16;if(Math.abs(p-cur)<.0004)cur=p;
+if(cur!==q){q=cur;const t=cl((cur-.17)/.71),F=trunk+t*(Dm-trunk)*1.02,far=ez(cl((cur-.2)/.52)),S=near+(scale-near)*far,X=bx+(end-bx)*far;
+const up=cl(cur/.1),u=W<=820?ez(up)*.8+far*.2:far,to=W<=820?.4:.44,drop=W<=820?hf*.9*ez(cl((cur-.1)/.1)):0;love.style.transform=`translate(${W<=820?0:(X-.4*tw*S-x0).toFixed(1)}px,${drop.toFixed(1)}px) scale(${(1-(1-to)*u).toFixed(4)})`;word.style.opacity=cur>.0005?0:1;
+g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);g.font=`700 ${EM}px Literata, Georgia, serif`;g.textAlign='center';
+if(cur>.0005)for(const o of G){if(!o.dep&&!o.b){/* the headline's own letters stand up, last one first */
+const k=cl((cur-.004-(4-o.i)*.02)/.1),kx=1-(1-k)**3,ky=ez(k),z=(hf+(o.z*S-hf)*ky)*D/EM,a=o.a*kx,c=Math.cos(a),n=Math.sin(a),hx0=hx[o.i],hy=ground-hf*.25;g.setTransform(c*z,-n*z,n*z,c*z,(hx0+(X+o.x*S-hx0)*kx)*D,(hy+(ground-o.y*S-hy)*ky)*D);g.fillStyle=INK[0];g.fillText(o.k,0,EM*.25);continue}
+const v=F-o.d;if(v<=0)continue;const m=o.b?cl(v/150):ez(cl(v/50))*(.4+.6*ez(cl(v/380))),z=o.z*S*m*D/EM;if(z*EM<1.2)continue;const c=Math.cos(o.a),n=Math.sin(o.a),i=chars.indexOf(o.k);g.setTransform(c*z,-n*z,n*z,c*z,(X+o.x*S)*D,(ground-o.y*S)*D);if(z*EM>100){g.fillStyle=INK[o.c];g.fillText(o.k,0,EM*.25)}else g.drawImage(atlas,i*CELL,o.c*CELL,CELL,CELL,-CELL/2,-CELL/2,CELL,CELL)}}
+if(cur!==p)requestAnimationFrame(draw);else run=false};
+const kick=()=>{if(!run&&ready){run=true;requestAnimationFrame(draw)}};
+const go=()=>{ready=true;cut();size()};document.fonts&&document.fonts.load?document.fonts.load('700 72px Literata').then(go,go):go();
+addEventListener('scroll',kick,{passive:true});let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw||innerWidth>820){lw=innerWidth;ready&&size()}})}
+</script>
+</body>
+</html>
